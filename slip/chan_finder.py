@@ -116,7 +116,7 @@ def main():
     #     default="optical", help="Velocity convention opt[ical]/rad[io]/rel[ativistic] (default: optical)."
     # )
     parser.add_argument(
-        "-c", "--cutout", type=str, default=None,
+        "-ct", "--cutout", type=str, default=None,
         help="Cutout bandwidth around the found channel (e.g., 100km/s or 0.1MHz). \nTotal bandwidth of the output will be double this value (e.g. 200km/s or 0.2MHz)"
     )
 
